@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,other,22.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+2,other,480.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+3,other,110.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+4,other,60.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+5,other,150.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+6,other,25.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+7,other,80.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+8,other,18.00,MANUAL_REVIEW,Verify duplicate use with claim(s) 23. Gemini rejected the request (HTTP 404).
+9,other,95.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+10,other,90.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+11,other,60.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+12,other,200.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+13,other,30.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+14,other,49.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+15,other,-20.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+16,other,115.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+17,other,140.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+18,other,450.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+19,other,24.80,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+20,other,14.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+21,other,40.00,MANUAL_REVIEW,Verify duplicate use with claim(s) 25. Gemini rejected the request (HTTP 404).
+22,other,300.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+23,other,18.00,MANUAL_REVIEW,Verify duplicate use with claim(s) 8. Gemini rejected the request (HTTP 404).
+24,other,9.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+25,other,40.00,MANUAL_REVIEW,Verify duplicate use with claim(s) 21. Gemini rejected the request (HTTP 404).
+26,other,150.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+27,other,100.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+28,other,40.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+29,other,45.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+30,other,530.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+31,other,35.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+32,other,12.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+33,other,12.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+34,other,150.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+35,other,-12.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+36,other,120.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+37,other,59.90,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+38,other,12.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+39,other,30.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+40,other,6.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
