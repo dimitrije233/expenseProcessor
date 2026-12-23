@@ -4,9 +4,18 @@ A command-line pipeline that reads employee expense claims, extracts facts from 
 receipts with Google Gemini, applies the reimbursement policy in Python and writes
 `results.csv` with `APPROVED`, `REJECTED` or `MANUAL_REVIEW` for each claim.
 
-> **Status:** `claims.csv` (40 claims) is included, but the referenced PDFs have not been
-> supplied, so there is no `results.csv` yet. The code has been tested with a mocked Gemini
-> client only, not against the live API.
+## Approach: how decisions are made
+
+**The AI reads, Python decides.** Gemini turns each receipt and claim description into
+structured facts (category, total, currency, client name, alcohol and so on). It never chooses
+`APPROVED` or `REJECTED`. Fixed rules in `policy_engine.py` do that, so every decision can be
+traced to a rule and tested.
+
+AI output is not trusted blindly: types and allowed values are validated, the printed total and
+client name are checked against the source text, and anything doubtful goes to a person.
+
+The included `results.csv` covers all 40 claims: 17 `APPROVED`, 5 `REJECTED` and
+18 `MANUAL_REVIEW`.
 
 ## Architecture
 
@@ -48,8 +57,8 @@ as context. The supplied file uses `document` and `description`.
 ## Model
 
 `gemini-flash-lite-latest`, as the assignment requires: a small, fast, low-cost model suited to
-structured extraction. It is an alias that can move to a new model version; set `GEMINI_MODEL`
-to pin one.
+structured extraction. It is called through API version `v1beta` (the alias was not found on
+`v1`). The alias can move to a new model version; set `GEMINI_MODEL` to pin one.
 
 ## AI extraction and policy evaluation
 
@@ -91,6 +100,10 @@ The limiter covers one process only.
 - Unprocessed claims have category `other`.
 
 ## Limitations and improvements
+
+The model is not fully consistent about whether an item description ("Monitor for work",
+"Keyboard and mouse") states a business purpose, so similar claims can get different decisions.
+A clearer definition of business purpose in the policy would fix this.
 
 No OCR, so scanned receipts go to review. Duplicates are not tracked across runs. Possible
 additions: OCR, a persistent document-hash store, dated exchange rates, a result cache and
