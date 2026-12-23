@@ -1,41 +1,41 @@
 id,category,amount_eur,decision,reasoning
-1,other,22.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-2,other,480.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-3,other,110.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-4,other,60.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-5,other,150.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-6,other,25.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-7,other,80.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-8,other,18.00,MANUAL_REVIEW,Verify duplicate use with claim(s) 23. Gemini rejected the request (HTTP 404).
-9,other,95.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-10,other,90.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-11,other,60.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-12,other,200.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-13,other,30.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-14,other,49.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-15,other,-20.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-16,other,115.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-17,other,140.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-18,other,450.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-19,other,24.80,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-20,other,14.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-21,other,40.00,MANUAL_REVIEW,Verify duplicate use with claim(s) 25. Gemini rejected the request (HTTP 404).
-22,other,300.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-23,other,18.00,MANUAL_REVIEW,Verify duplicate use with claim(s) 8. Gemini rejected the request (HTTP 404).
-24,other,9.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-25,other,40.00,MANUAL_REVIEW,Verify duplicate use with claim(s) 21. Gemini rejected the request (HTTP 404).
-26,other,150.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-27,other,100.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-28,other,40.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-29,other,45.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-30,other,530.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-31,other,35.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-32,other,12.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-33,other,12.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-34,other,150.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-35,other,-12.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-36,other,120.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-37,other,59.90,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-38,other,12.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-39,other,30.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
-40,other,6.00,MANUAL_REVIEW,Verify this claim manually. Gemini rejected the request (HTTP 404).
+1,meal,22.00,REJECTED,Rejected: alcohol is not reimbursed.
+2,software,480.00,MANUAL_REVIEW,Verify: the amount is above 200 EUR and needs approval.
+3,accommodation,110.00,APPROVED,The accommodation expense satisfies all applicable policy rules.
+4,meal,60.00,APPROVED,The meal expense satisfies all applicable policy rules.
+5,services,150.00,APPROVED,The services expense satisfies all applicable policy rules.
+6,meal,25.00,APPROVED,The meal expense satisfies all applicable policy rules.
+7,software,80.00,MANUAL_REVIEW,Verify: the business purpose is missing or unclear.
+8,meal,18.00,MANUAL_REVIEW,Verify: the same document is also used by claim(s) 23.
+9,meal,95.00,REJECTED,Rejected: 95.00 EUR exceeds the 80 EUR client meal limit.
+10,equipment,90.00,MANUAL_REVIEW,"Verify: the evidence is ambiguous or conflicting, so compare claim and document; the business purpose is missing or unclear."
+11,services,60.00,MANUAL_REVIEW,Verify: the business purpose is missing or unclear.
+12,equipment,200.00,MANUAL_REVIEW,Verify: the business purpose is missing or unclear.
+13,transport,30.00,MANUAL_REVIEW,"Verify: claimed 30.00 EUR differs from document 10.00 EUR; the evidence is ambiguous or conflicting, so compare claim and document."
+14,software,49.00,APPROVED,The software expense satisfies all applicable policy rules.
+15,equipment,-20.00,MANUAL_REVIEW,"Verify: this is a credit note or negative amount, so check the original invoice; the business purpose is missing or unclear."
+16,accommodation,115.00,APPROVED,The accommodation expense satisfies all applicable policy rules.
+17,accommodation,140.00,REJECTED,Rejected: 140.00 EUR per night exceeds the 120 EUR limit.
+18,equipment,450.00,MANUAL_REVIEW,Verify: the amount is above 200 EUR and needs approval.
+19,meal,24.80,APPROVED,The meal expense satisfies all applicable policy rules.
+20,transport,14.00,APPROVED,The transport expense satisfies all applicable policy rules.
+21,equipment,40.00,MANUAL_REVIEW,Verify: the same document is also used by claim(s) 25; the business purpose is missing or unclear.
+22,accommodation,300.00,REJECTED,Rejected: 150.00 EUR per night exceeds the 120 EUR limit.
+23,meal,18.00,MANUAL_REVIEW,Verify: the same document is also used by claim(s) 8.
+24,transport,9.00,APPROVED,The transport expense satisfies all applicable policy rules.
+25,equipment,40.00,MANUAL_REVIEW,Verify: the same document is also used by claim(s) 21.
+26,equipment,150.00,MANUAL_REVIEW,Verify: the business purpose is missing or unclear.
+27,services,100.00,APPROVED,The services expense satisfies all applicable policy rules.
+28,meal,40.00,REJECTED,Rejected: 40.00 EUR exceeds the 30 EUR meal limit.
+29,other,45.00,MANUAL_REVIEW,Verify: no policy rule covers the category 'other'; the business purpose is missing or unclear.
+30,equipment,530.00,MANUAL_REVIEW,Verify: the amount is above 200 EUR and needs approval.
+31,services,35.00,APPROVED,The services expense satisfies all applicable policy rules.
+32,transport,12.00,APPROVED,The transport expense satisfies all applicable policy rules.
+33,transport,12.00,APPROVED,The transport expense satisfies all applicable policy rules.
+34,equipment,150.00,APPROVED,The equipment expense satisfies all applicable policy rules.
+35,software,-12.00,MANUAL_REVIEW,"Verify: this is a credit note or negative amount, so check the original invoice; the business purpose is missing or unclear."
+36,other,120.00,MANUAL_REVIEW,Verify: no policy rule covers the category 'other'.
+37,transport,59.90,APPROVED,The transport expense satisfies all applicable policy rules.
+38,software,12.00,MANUAL_REVIEW,Verify: the business purpose is missing or unclear.
+39,transport,30.00,APPROVED,The transport expense satisfies all applicable policy rules.
+40,meal,6.00,APPROVED,The meal expense satisfies all applicable policy rules.

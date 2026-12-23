@@ -178,7 +178,9 @@ class GeminiProcessor:
         self.limiter = limiter or RateLimiter(config.requests_per_minute)
         self.client = client or genai.Client(
             api_key=config.api_key,
-            http_options=types.HttpOptions(timeout=int(config.timeout_seconds * 1000)),
+            # The "-latest" model aliases are served by v1beta, not by v1.
+            http_options=types.HttpOptions(api_version="v1beta",
+                                           timeout=int(config.timeout_seconds * 1000)),
         )
 
     def _request(self, prompt: str) -> str:
@@ -199,6 +201,8 @@ class GeminiProcessor:
             except errors.APIError as exc:
                 reason = f"HTTP {exc.code}"
                 if exc.code not in RETRY_CODES:
+                    detail = str(exc.message).replace(self.config.api_key or "\0", "***")
+                    log.error("Gemini %s: %s", reason, detail)
                     raise AIError(f"Gemini rejected the request ({reason})") from None
             except (httpx2.TransportError, ConnectionError, TimeoutError) as exc:
                 reason = type(exc).__name__
